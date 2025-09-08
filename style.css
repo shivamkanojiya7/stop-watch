@@ -1,0 +1,51 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    background: linear-gradient(135deg,#6a11cb,#2575fc);
+    color: aliceblue;
+     height: 100vh;
+    display:flex;
+    justify-content: center;
+    align-items: center;
+
+}
+
+.stopwatch{
+    border:1px solid white;
+    border-radius: 40px;
+    background: rgba(255, 255, 255,0.1);
+    margin:20px;
+    width:500px;
+    padding:70px;
+    box-shadow: 0 8px 25px rgba(0,0,0,0.2);
+                                                  
+}
+h1{
+    margin-left:55px;
+   font-size: 50px;
+}
+.buttons i{
+   padding: 20px;
+   margin: 20px  ;
+   border: 1px solid ;
+   border-radius: 50px;
+    
+}
+#play{
+    background: #28c76f;
+    ;
+    border-radius: 50px;
+}
+#reset{
+    background: #ff9f43;
+    color: white;
+    box-shadow: 0 4px 10px rgba(255,159,67,0.4);
+}
+#stop{
+    background: #ea5455;
+    color: azure;
+      box-shadow: 0 4px,10px, rgba(234,84,85,0.4);
+}
